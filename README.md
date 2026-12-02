@@ -1,3 +1,5 @@
+Forked from desjerez/New-Journey. Team project for Software Engineering II. My contributions: TOTP multi-factor authentication, user comments, PostgreSQL tables, and integrating team members' app versions.
+
 # 🐻 New Journey
 
 > **Discover, save, and experience the best places across New Jersey**
@@ -150,13 +152,14 @@ flutter run
 
 
 
-| Name            | Role |
+| Name            | Role              |
+|-----------------|-------------------|
 | Destiny Jerez   | Backend Developer |
 | Karolina Szwarc | Backend Developer |
 | Geena Armstrong | Backend Developer |
 | Dania Aslam     | Frontend Developer|
 | Ewurabena Amuah | Frontend Developer|
-| Meliza Garcia   | Fontend Developer |
+| Meliza Garcia   | Frontend Developer|
 
 
 For help getting started with Flutter development, view the
